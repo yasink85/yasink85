@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Yasin Keshvari 👋
 
-<!--
-**yasink85/yasink85** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- I'm a Computer Engineering student.
+- I'm currently learning Python, Java, HTML, and CSS.
+- I'm interested in software development and technology.
+- I'm working on improving my programming skills.
+
+### Technologies I'm Learning
+- Python
+- Java
+- HTML
+- CSS
+
+### Goals
+- Build practical programming projects.
+- Improve my problem-solving skills.
+- Learn new technologies and tools.
+
+---
+
+Thanks for visiting my profile! 😊
